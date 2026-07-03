@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Before/After",
+  "version": "0.1.0",
+  "description": "Capture before/after screenshots, align, diff, and export comparisons",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "sidePanel",
+    "storage",
+    "scripting",
+    "unlimitedStorage"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "side_panel": {
+    "default_path": "src/sidepanel/index.html"
+  },
+  "action": {
+    "default_title": "Before/After — capture current tab"
+  },
+  "background": {
+    "service_worker": "src/background/index.ts",
+    "type": "module"
+  },
+  "icons": {
+    "16": "public/icon.svg",
+    "48": "public/icon.svg",
+    "128": "public/icon.svg"
+  }
+}
